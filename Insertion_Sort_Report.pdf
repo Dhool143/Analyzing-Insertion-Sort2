@@ -1,0 +1,97 @@
+Insertion Sort Analysis Report
+
+Introduction
+
+The purpose of this assignment was to implement the Insertion Sort algorithm, test it with different 
+types of arrays, and analyze its performance. Insertion Sort is a comparison-based sorting algorithm 
+that builds a sorted portion of the array one element at a time. It is known for being simple, stable, and efficient for small or
+ nearly sorted datasets.
+
+Implementation
+
+The Insertion Sort algorithm was implemented in Python. The algorithm begins with the second element and 
+compares it to the elements before it. If the element is smaller, larger elements are shifted one position to the right 
+until the correct position is found. This process continues until the entire array is sorted in ascending order.
+
+Test Cases and Results
+
+Test Case 1: Small Array
+
+Input: [5, 2, 4, 6, 1, 3]
+
+Output: [1, 2, 3, 4, 5, 6]
+
+Result: Passed
+
+Test Case 2: Large Array
+
+Input: [45, 12, 78, 3, 56, 89, 23, 11, 67, 90, 34, 8, 100, 5, 17]
+
+Output: [3, 5, 8, 11, 12, 17, 23, 34, 45, 56, 67, 78, 89, 90, 100]
+
+Result: Passed
+
+Test Case 3: Nearly Sorted Array
+
+Input: [1, 2, 3, 5, 4, 6, 7, 8, 9]
+
+Output: [1, 2, 3, 4, 5, 6, 7, 8, 9]
+
+Result: Passed
+
+Test Case 4: Reversed Array
+
+Input: [9, 8, 7, 6, 5, 4, 3, 2, 1]
+
+Output: [1, 2, 3, 4, 5, 6, 7, 8, 9]
+
+Result: Passed
+
+Best-Case Analysis
+
+The nearly sorted array represents the best-case scenario for Insertion Sort. In this 
+situation, only a small number of comparisons and shifts are required because most elements are already 
+in the correct position. As a result, the algorithm performs close to O(n) time complexity.
+
+Worst-Case Analysis
+
+The reversed array represents the worst-case scenario. Every element must be compared with all previously 
+sorted elements and shifted into place. This requires the maximum number of comparisons and movements, resulting in O(n²) time complexity.
+
+Average-Case Analysis
+
+For randomly ordered arrays, Insertion Sort performs an average of O(n²) operations. Although it is not as efficient
+ as advanced algorithms such as QuickSort, it performs reasonably well for small datasets and partially sorted data.
+
+Space Complexity Discussion
+
+Insertion Sort uses only a few additional variables while sorting. It does not require an additional array or large 
+data structure. Therefore, its space complexity is O(1), and it is considered an in-place sorting algorithm.
+
+Stability Analysis
+
+Insertion Sort is a stable sorting algorithm. Equal elements maintain their original relative
+ order after sorting. For example, if two records have the same key value, their order in the original array will remain unchanged after the sorting process.
+
+Efficiency Discussion
+
+Insertion Sort is very efficient for small arrays and nearly sorted data. However, as the size of the dataset increases, its O(n²) 
+time complexity makes it less efficient than algorithms such as QuickSort or Merge Sort. Compared to Bubble Sort, Insertion Sort generally performs 
+fewer swaps and is often faster in practice.
+
+Practical Applications
+
+Insertion Sort is useful when sorting small datasets, nearly sorted data, or when memory
+ usage must remain minimal. It is also commonly used as part of more advanced hybrid sorting algorithms.
+
+Improvements and Variations
+
+One variation of Insertion Sort is Binary Insertion Sort, which uses binary search to locate 
+the insertion position more efficiently. Another example is TimSort, which combines Insertion Sort with 
+Merge Sort and is used in many modern programming languages because of its excellent real-world performance.
+
+Conclusion
+
+The Insertion Sort algorithm was successfully implemented and tested using several different input arrays. All
+ test cases produced the expected results. The analysis showed that Insertion Sort performs well on small and nearly 
+ sorted datasets, requires only O(1) extra space, and maintains stability. While it is not the most efficient algorithm for large datasets, it remains a valuable and widely used sorting technique.
